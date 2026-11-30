@@ -909,7 +909,7 @@ environments:
       linux-64:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/alsa-lib-1.2.16.1-h7cc23a3_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/assimp-6.0.5-ha0daef8_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/assimp-6.0.6-ha0daef8_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/at-spi2-atk-2.38.0-h0630a04_3.tar.bz2
       - conda: https://conda.anaconda.org/conda-forge/linux-64/at-spi2-core-2.40.3-h0630a04_0.tar.bz2
       - conda: https://conda.anaconda.org/conda-forge/linux-64/atk-1.0-2.38.0-h04ea711_2.conda
@@ -1496,7 +1496,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/_openmp_mutex-4.5-8_kmp_llvm.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/assimp-6.0.5-hb391aae_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/assimp-6.0.6-hb391aae_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/atk-1.0-2.38.0-hd03087b_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/bullet-3.25-h652a6e0_5.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/bullet-cpp-3.25-py312h5978115_5.conda
@@ -1982,9 +1982,9 @@ packages:
     - alsa-lib >=1.2.16.1,<1.3.0a0
   size: 594986
   timestamp: 1787763412911
-- conda: https://conda.anaconda.org/conda-forge/linux-64/assimp-6.0.5-ha0daef8_2.conda
-  sha256: 6d00e45a186ba24de7fc25b54b28b3f7e6b8ad5a63d8cb6c9d9400866eae045f
-  md5: 8b2d6fca76b5a813b0d586f5cc2b7dc1
+- conda: https://conda.anaconda.org/conda-forge/linux-64/assimp-6.0.6-ha0daef8_0.conda
+  sha256: 0bc811c0498713a20bbe7c7ef4facc88b7f5222c7cc4c2b5366ccb5d29d708eb
+  md5: 2202c1afe260d1f9b0b0946ba771467c
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=15
@@ -1995,9 +1995,9 @@ packages:
   license_family: BSD
   run_exports:
     weak:
-    - assimp >=6.0.5,<7.0a0
-  size: 3786716
-  timestamp: 1789492155494
+    - assimp >=6.0.6,<7.0a0
+  size: 3842311
+  timestamp: 1794309586218
 - conda: https://conda.anaconda.org/conda-forge/linux-64/at-spi2-atk-2.38.0-h0630a04_3.tar.bz2
   sha256: 26ab9386e80bf196e51ebe005da77d57decf6d989b4f34d96130560bc133479c
   md5: 6b889f174df1e0f816276ae69281af4d
@@ -6337,9 +6337,9 @@ packages:
     - _openmp_mutex >=4.5
   size: 8016
   timestamp: 1788046437162
-- conda: https://conda.anaconda.org/conda-forge/osx-arm64/assimp-6.0.5-hb391aae_2.conda
-  sha256: a5075af3fbcb5535cda382de89a3e1fa6f99b5545f10a8e4cc570532734c00c2
-  md5: 852391a6d9e7f6e84748264a149f340d
+- conda: https://conda.anaconda.org/conda-forge/osx-arm64/assimp-6.0.6-hb391aae_0.conda
+  sha256: 4831d4f5695e74a7767d9dbabb656e678498d6770aea2fbe26072b1adbdbbeb4
+  md5: 0f1033eeba459ded10bf2b1ce58c9867
   depends:
   - __osx >=11.0
   - libcxx >=21
@@ -6349,9 +6349,9 @@ packages:
   license_family: BSD
   run_exports:
     weak:
-    - assimp >=6.0.5,<7.0a0
-  size: 2502047
-  timestamp: 1789491995664
+    - assimp >=6.0.6,<7.0a0
+  size: 2534282
+  timestamp: 1794309525048
 - conda: https://conda.anaconda.org/conda-forge/osx-arm64/atk-1.0-2.38.0-hd03087b_2.conda
   sha256: b0747f9b1bc03d1932b4d8c586f39a35ac97e7e72fe6e63f2b2a2472d466f3c1
   md5: 57301986d02d30d6805fdce6c99074ee
